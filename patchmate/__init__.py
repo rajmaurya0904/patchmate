@@ -5,3 +5,5 @@ improvements, for code reviewers on small to medium projects.
 """
 
 __version__ = "0.1.0"
+
+__all__ = []
