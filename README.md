@@ -2,7 +2,7 @@
 
 **An AI‑assisted Git patch reviewer that highlights risky changes and suggests improvements, for code reviewers on small to medium projects.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+PatchMate tackles the tedious part of code reviews: spotting hidden bugs, anti‑patterns, and risky refactors in large diffs. By automatically flagging problematic changes and offering concrete suggestions, it cuts review time and helps maintain a high quality codebase.
 
 ## Example
 
