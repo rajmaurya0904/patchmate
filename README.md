@@ -24,7 +24,8 @@ pip install -e ".[dev]"
 
 ## Limitations
 
-<!-- Honest and short: what it does NOT do, known gaps. -->
+- Only processes added lines; deletions are ignored.
+- Relies on simple heuristics, so complex refactors may not be fully understood.
 
 ## Development
 
